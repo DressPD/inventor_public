@@ -1,5 +1,16 @@
 # InventOR v1.3.0 — verified archive and subsequent paper corrections
 
+## Benchmark study and version-2 extension — 18 December 2026
+
+Masked-panel support for the equal-service benchmark study and the version-2 prompt
+extension is included in this release (see `docs/benchmark_and_v2.md`): arms and
+estimator, further arms B1-B3, input check, version-2 prompt, version-2 policies and
+summaries of three masked generations, and tests. The industrial panel, its pair-level
+outputs, the platform runner and raw platform responses are not included. Not tagged
+or archived; a refreshed archive requires separate approval. A blind test on the
+published masked CSV recovered the per-pair scale factor for 366 of 411 pairs, so the
+scale masking is weak (see README).
+
 ## Secondary offline support — 29 October 2026 (later local extension)
 
 The working revision now credits Yan–Ji, SimGPT and InvEvolve (explicit arXiv v4

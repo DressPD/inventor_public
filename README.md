@@ -70,7 +70,7 @@ reciprocal factors (economic products survive before rounding); the
 factors, the salt and the source data are not released. Dates and plant
 structure are unchanged.
 
-The panel is pseudonymized, not demonstrated anonymous. Exact dates, lead-time
+The panel is pseudonymized, not demonstrated anonymous. The per-pair scale factors are not secret in effect: because the source quantities are whole units, a blind test on the public file alone recovered the factor for 366 of 411 pairs (89%), so absolute quantities and unit costs can be reconstructed for most pairs. Exact dates, lead-time
 sequences, normalized demand, stable identifiers and invariant economics retain
 linkage and attribute-disclosure risk. The 233,078 rows form 220,017 pair-date
 groups; 12,036 repeated groups across 62/411 pairs have unvalidated additive grain.
